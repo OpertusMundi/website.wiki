@@ -12,3 +12,7 @@
 | [Transform](https://github.com/OpertusMundi/transform) | [0.1.0-a](https://github.com/OpertusMundi/transform/releases/tag/0.1.0-a) | [Docs](https://opertusmundi.github.io/transform/) | | |
 | [Mail Service](https://github.com/OpertusMundi/bpm-engine-service) | | | `mailer` |
 | [Message Service](https://github.com/OpertusMundi/message-service) | | | `messenger` |
+| [Catalogue](https://github.com/OpertusMundi/catalogue-service) | | [Docs](https://opertusmundi.github.io/catalogue-service/) | `catalogueapi` |
+| [Persistent Identifier Service](https://github.com/OpertusMundi/persistent-identifier-service) | | | `pid` | 
+| Identity Server | | | `keycloak` |
+
